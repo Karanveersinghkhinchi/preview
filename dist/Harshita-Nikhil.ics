@@ -1,0 +1,68 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3dotcreatives//NH 2027//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:nh27-nathdwara-0@3dotcreatives.in
+DTSTAMP:20261222T090000Z
+DTSTART:20270130T023000Z
+SUMMARY:Harshita & Nikhil - Vinayak Sthapana
+LOCATION:The Maruti Nandan Grand Hotel\, NH 08\, Rabcha\, Nathdwara\, Rajasthan
+END:VEVENT
+BEGIN:VEVENT
+UID:nh27-nathdwara-1@3dotcreatives.in
+DTSTAMP:20261222T090000Z
+DTSTART:20270130T033000Z
+SUMMARY:Harshita & Nikhil - Kalash
+LOCATION:The Maruti Nandan Grand Hotel\, NH 08\, Rabcha\, Nathdwara\, Rajasthan
+END:VEVENT
+BEGIN:VEVENT
+UID:nh27-nathdwara-2@3dotcreatives.in
+DTSTAMP:20261222T090000Z
+DTSTART:20270130T060000Z
+SUMMARY:Harshita & Nikhil - Haldi Carnival
+LOCATION:The Maruti Nandan Grand Hotel\, NH 08\, Rabcha\, Nathdwara\, Rajasthan
+END:VEVENT
+BEGIN:VEVENT
+UID:nh27-nathdwara-3@3dotcreatives.in
+DTSTAMP:20261222T090000Z
+DTSTART:20270130T093000Z
+SUMMARY:Harshita & Nikhil - Sagai Dastur
+LOCATION:The Maruti Nandan Grand Hotel\, NH 08\, Rabcha\, Nathdwara\, Rajasthan
+END:VEVENT
+BEGIN:VEVENT
+UID:nh27-nathdwara-4@3dotcreatives.in
+DTSTAMP:20261222T090000Z
+DTSTART:20270130T133000Z
+SUMMARY:Harshita & Nikhil - Sangeet
+LOCATION:The Maruti Nandan Grand Hotel\, NH 08\, Rabcha\, Nathdwara\, Rajasthan
+END:VEVENT
+BEGIN:VEVENT
+UID:nh27-nathdwara-5@3dotcreatives.in
+DTSTAMP:20261222T090000Z
+DTSTART:20270131T060000Z
+SUMMARY:Harshita & Nikhil - Mayra
+LOCATION:The Maruti Nandan Grand Hotel\, NH 08\, Rabcha\, Nathdwara\, Rajasthan
+END:VEVENT
+BEGIN:VEVENT
+UID:nh27-nathdwara-6@3dotcreatives.in
+DTSTAMP:20261222T090000Z
+DTSTART:20270131T113000Z
+SUMMARY:Harshita & Nikhil - Blessings & Dinner
+LOCATION:The Maruti Nandan Grand Hotel\, NH 08\, Rabcha\, Nathdwara\, Rajasthan
+END:VEVENT
+BEGIN:VEVENT
+UID:nh27-nathdwara-7@3dotcreatives.in
+DTSTAMP:20261222T090000Z
+DTSTART:20270131T123000Z
+SUMMARY:Harshita & Nikhil - Baraat Welcome
+LOCATION:The Maruti Nandan Grand Hotel\, NH 08\, Rabcha\, Nathdwara\, Rajasthan
+END:VEVENT
+BEGIN:VEVENT
+UID:nh27-nathdwara-8@3dotcreatives.in
+DTSTAMP:20261222T090000Z
+DTSTART:20270131T181500Z
+SUMMARY:Harshita & Nikhil - Pheras
+LOCATION:The Maruti Nandan Grand Hotel\, NH 08\, Rabcha\, Nathdwara\, Rajasthan
+END:VEVENT
+END:VCALENDAR
