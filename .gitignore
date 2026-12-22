@@ -1,0 +1,17 @@
+node_modules/
+.next/
+.nuxt/
+dist/
+build/
+out/
+coverage/
+.env
+.env.*
+!.env.example
+!.env.sample
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.vercel/
